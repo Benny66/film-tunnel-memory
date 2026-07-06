@@ -1,0 +1,66 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-card: #111;
+  --bg-input: #1a1a1a;
+  --border: #333;
+  --text: #e8e0d0;
+  --text-muted: #888;
+  --text-dim: #666;
+  --accent: #c4a35a;
+  --danger: #e74c3c;
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--text);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Touch-friendly defaults for mobile */
+@media (pointer: coarse) {
+  button, a, input, textarea, select {
+    min-height: 44px;
+  }
+}
+
+/* Short screen adjustments */
+@media (max-height: 580px) {
+  .login-subtitle { margin-bottom: 16px !important; }
+}
